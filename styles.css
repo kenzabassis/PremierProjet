@@ -1,3 +1,23 @@
 h1 {
   color: red;
 }
+
+.cagnotte {
+  border: 2px solid #2e7d32;
+  border-radius: 8px;
+  padding: 16px;
+  max-width: 320px;
+}
+
+.barre {
+  background: #e0e0e0;
+  height: 12px;
+  border-radius: 6px;
+}
+
+.progression {
+  background: #2e7d32;
+  width: 24%;
+  height: 100%;
+  border-radius: 6px;
+}
